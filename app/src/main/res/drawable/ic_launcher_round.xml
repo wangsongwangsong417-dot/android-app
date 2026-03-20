@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- 圆形背景 - 蓝色天空 -->
+    <path
+        android:fillColor="#4A90E2"
+        android:pathData="M54,54m-54,0a54,54 0,1 1,108 0a54,54 0,1 1,-108 0" />
+
+    <!-- 太阳 - 右上角 -->
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M70,26m-10,0a10,10 0,1 1,20 0a10,10 0,1 1,-20 0" />
+
+    <!-- 太阳光芒 -->
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M70,10 L70,16 M70,36 L70,42 M54,26 L60,26 M80,26 L86,26 M58,14 L63,19 M77,33 L82,38 M58,38 L63,33 M77,19 L82,14"
+        android:strokeWidth="1.8"
+        android:strokeLineCap="round" />
+
+    <!-- 云朵 - 左下角 -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M34,70m-12,0a12,12 0,1 1,24 0a12,12 0,1 1,-24 0" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M50,66m-10,0a10,10 0,1 1,20 0a10,10 0,1 1,-20 0" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M41,76m-9,0a9,9 0,1 1,18 0a9,9 0,1 1,-18 0" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M52,74m-7,0a7,7 0,1 1,14 0a7,7 0,1 1,-14 0" />
+
+    <!-- 雨滴装饰 -->
+    <path
+        android:fillColor="#7EC8E3"
+        android:pathData="M38,88c0,-3.5 3.5,-7 7,-7c3.5,0 7,3.5 7,7c0,3.5 -7,10.5 -7,10.5c0,0 -7,-7 -7,-10.5z" />
+    <path
+        android:fillColor="#7EC8E3"
+        android:pathData="M52,86c0,-2.8 2.8,-5.6 5.6,-5.6c2.8,0 5.6,2.8 5.6,5.6c0,2.8 -5.6,8.4 -5.6,8.4c0,0 -5.6,-5.6 -5.6,-8.4z" />
+</vector>
