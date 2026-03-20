@@ -1,0 +1,10 @@
+# 复制为 local.properties 后填入本机 Android SDK 路径（勿提交 local.properties）
+# macOS 默认常见路径：
+sdk.dir=/Users/wangsong/Library/Android/sdk
+#
+# 若提示「Directory does not exist」：本机尚无该目录。可安装 Android Studio，
+# 或在仓库根目录执行：bash scripts/bootstrap-android-sdk.sh（macOS，需联网）
+#
+# 若已安装 Android Studio 但未建本文件，也可在终端执行后重试构建：
+#   export ANDROID_HOME="$HOME/Library/Android/sdk"
+# （或把该路径写入本文件的 sdk.dir=）
